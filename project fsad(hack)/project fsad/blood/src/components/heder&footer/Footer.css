@@ -1,0 +1,122 @@
+/* Footer button styles */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0px;
+  padding: 10px;
+  text-align: center;
+  background-color: white;
+}
+.footer-button {
+    padding: 8px 15px;
+    background-color: #333;
+    color: #ffff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    }
+    
+    .footer-button:hover {
+    background-color: #58585e;
+    }
+    
+    /* Add other button specific styles here as needed */
+    
+      
+    
+    nav ul {
+        list-style: none;
+        margin-left: 200px;
+        padding: 10;
+    }
+    
+    nav ul li {
+        display: inline;
+        margin: 0 15px;
+    }
+    
+    section {
+        margin: 20px;
+        padding: 20px;
+        color: black;
+        background: white;
+        border-radius: 5px;
+    }
+    
+    .footer {
+      display: flex;
+      flex-direction: column;
+      width: 200%;
+      padding: 20px;
+      text-align: center;
+      border-top: 3px solid #cdcdcd;
+    }
+    
+    .footer-content {
+      background-color: #e5e5f7;
+      justify-content: center;
+      color: #333;
+      display: flex;
+      gap: 250px;
+    }
+    
+    .footer-content p {
+      margin: 10px 0;
+    }
+    
+    .footer-paragraph {
+                  
+      margin-left: 20%; 
+    }
+    
+    .footer-content a {
+      color: #007bff;
+      text-decoration: none;
+    }
+    
+    .footer-content a:hover {
+      text-decoration: underline;
+    }
+    
+    .footer-row {
+      display: flex;
+      align-items: center;
+    }
+    
+    .contact {
+      margin-top: 10px;
+      font-weight: bold;
+      margin-right: 20px;
+    }
+    
+    .subscription-form {
+      margin-bottom: 20px;
+    }
+    
+    .subscription-form p {
+      color: #333;
+      margin: 10px 0;
+      font-weight: bold;
+    }
+    
+    .subscription-form input[type="email"] {
+      padding: 8px;
+      width: 200px;
+      margin-left: 42%;
+      background-color:aliceblue;
+      color: #333;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+    
+    .subscription-form button {
+      padding: 8px 15px;
+      background-color: #333;
+      color: #ffff;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    
+    .subscription-form button:hover {
+      background-color:#58585e;
+    }

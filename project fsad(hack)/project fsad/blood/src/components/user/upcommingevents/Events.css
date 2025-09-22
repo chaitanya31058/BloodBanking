@@ -1,0 +1,14 @@
+.events-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100vh;
+    gap: 10px;
+  }
+
+.events-container li strong {
+    color: #007bff;
+  }
+
+  

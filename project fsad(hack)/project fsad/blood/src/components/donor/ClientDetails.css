@@ -1,0 +1,136 @@
+.client-details-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+
+.client-details-container {
+    min-height: 100vh;
+    background-color: white;
+    padding: 1rem;
+  }
+  
+  .client-details-wrapper {
+    max-width: 1024px;
+    margin: 0 auto;
+  }
+  
+  .header {
+    margin-bottom: 2rem;
+  }
+  
+  .header h1 {
+    font-size: 1.875rem;
+    font-family: serif;
+    margin-bottom: 1rem;
+    text-align: center;
+  }
+  
+  .header hr {
+    border-color: #d1d5db;
+  }
+  
+  .content-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+  }
+  
+  .form-section {
+    width: 100%;
+  }
+  
+  .intro-text {
+    font-size: 1.125rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .login-box {
+    background-color: #f3f4f6;
+    padding: 1rem;
+    margin-bottom: 2rem;
+  }
+  
+  .login-box a {
+    font-weight: 500;
+  }
+  
+  .form-row {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .form-group {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+  }
+  
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    width: 100%;
+    border: 1px solid #d1d5db;
+    padding: 0.5rem;
+  }
+  
+  .required {
+    color: #ef4444;
+  }
+  
+  .char-count {
+    text-align: right;
+    font-size: 0.875rem;
+    color: #6b7280;
+    margin-top: 0.25rem;
+  }
+  
+  .full-width {
+    margin-bottom: 2rem;
+  }
+  
+  .book-now-button {
+    width: 90%;
+    background-color: #312e81;
+    color: white;
+    padding: 0.75rem 1rem;
+    border: none;
+    cursor: pointer;
+    margin-bottom: 2rem;
+  }
+  
+  .book-now-button:hover {
+    background-color: #1e1b4b;
+  }
+  
+  @media (min-width: 768px) {
+    .client-details-container {
+      padding: 2rem;
+    }
+    
+    .content-wrapper {
+      flex-direction: row;
+    }
+    
+    .form-section {
+      width: 100%;
+    }
+    
+    .form-row {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+
+  .fott{
+    width: 87%;
+    margin-right: 100%;
+  }
